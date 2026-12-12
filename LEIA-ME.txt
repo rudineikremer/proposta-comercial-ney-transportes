@@ -1,10 +1,9 @@
-NEY PROPOSTAS V1.5
-Abra index.html no navegador para testar. Para instalar como PWA, publique os arquivos em HTTPS.
-Obrigatorios para gerar PDF: todos os campos de Identificacao, Transporte e cobranca (exceto Pedagios e Outros valores), Local de emissao, Responsavel pelo fornecedor e Situacao do servico (uma opcao).
-A secao 4 do PDF usa as novas frases fornecidas pelo usuario para Condicao, Faturamento e NCM.
-Limpar formulario restaura os valores iniciais. Para salvar o PDF, clique Gerar PDF / imprimir e escolha Salvar como PDF.
-Se as cores nao aparecerem, ative Graficos de segundo plano nas opcoes de impressao.
+PROPOSTA COMERCIAL - NEY TRANSPORTES V1.8
 
-V1.6: Texto de Condicao atualizado integralmente conforme solicitado.
-
-V1.7: Correção do esquema de cores claro e contraste explícito na impressão/PDF. Teste o PDF antes de atualizar o GitHub.
+Esta versao gera PDF diretamente no navegador, sem usar a janela de impressao.
+O PDF e composto por paginas A4 com cores fixas; o conteudo e rasterizado para evitar alteracoes de cor no Android.
+O arquivo sera salvo nos downloads. O formulario e os calculos anteriores foram mantidos.
+Teste no Android ANTES de enviar os arquivos ao GitHub.
+Para atualizar o GitHub, envie os CINCO arquivos: index.html, pdf-generator.js, sw.js, manifest.webmanifest e LEIA-ME.txt.
+O navegador pode solicitar permissao para baixar arquivos.
+Os dados preenchidos nao sao enviados a servidores.
