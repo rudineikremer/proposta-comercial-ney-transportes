@@ -1,12 +1,17 @@
-PROPOSTA COMERCIAL - NEY TRANSPORTES V1.9
+PROPOSTA COMERCIAL - NEY TRANSPORTES - VERSAO 1.9.3
 
-Novidades: Destino obrigatorio; condicao de frete; prazo de execucao; texto de garantia; novo titulo da secao 4.
-Mantidos: preenchimento, validacoes, valores automaticos, frase padrao das diarias, geracao direta de PDF, visual amarelo/grafite.
-O texto 'Nossas operacoes contam com seguro de carga ativo' deve ser confirmado pelo fornecedor antes de uso comercial.
-Teste local: extraia todos os arquivos na mesma pasta, abra index.html, preencha o formulario e clique em Gerar PDF.
-Para publicar no GitHub: envie os SEIS arquivos index.html, app.js, pdf-generator.js, manifest.webmanifest, sw.js, LEIA-ME.txt na raiz do repositorio.
-Nao atualize o GitHub antes de validar a versao 1.9 no computador e no Samsung.
+Inclui os icones personalizados de 192 e 512 px no PWA.
+Preserva o formulario da versao 1.9.2 e a geracao direta de PDF.
 
-Versao 1.9.1: corrigida a terceira opcao de Prazo de execucao, conforme texto solicitado.
+TESTE ANTES DE PUBLICAR:
+1. Extraia o ZIP inteiro em uma pasta.
+2. Abra index.html no navegador.
+3. Confira versao 1.9.3, campos, visualizacao e geracao de PDF.
 
-V1.9.2: Via de cobrança e Situação do serviço apresentam somente a resposta escolhida, sem X, tanto na prévia como no PDF.
+PUBLICACAO NO GITHUB:
+1. Envie TODOS os oito arquivos do ZIP para a raiz do repositorio.
+2. Confirme a substituicao dos arquivos existentes.
+3. Aguarde GitHub Pages publicar e atualize o navegador.
+4. No Samsung, remova o atalho antigo e adicione novamente para obter o novo icone.
+
+IMPORTANTE: confirme com o fornecedor a declaracao de seguro de carga ativo.
