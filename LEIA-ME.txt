@@ -1,0 +1,8 @@
+NEY PROPOSTAS V1.5
+Abra index.html no navegador para testar. Para instalar como PWA, publique os arquivos em HTTPS.
+Obrigatorios para gerar PDF: todos os campos de Identificacao, Transporte e cobranca (exceto Pedagios e Outros valores), Local de emissao, Responsavel pelo fornecedor e Situacao do servico (uma opcao).
+A secao 4 do PDF usa as novas frases fornecidas pelo usuario para Condicao, Faturamento e NCM.
+Limpar formulario restaura os valores iniciais. Para salvar o PDF, clique Gerar PDF / imprimir e escolha Salvar como PDF.
+Se as cores nao aparecerem, ative Graficos de segundo plano nas opcoes de impressao.
+
+V1.6: Texto de Condicao atualizado integralmente conforme solicitado.
