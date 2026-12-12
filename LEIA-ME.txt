@@ -6,3 +6,5 @@ Limpar formulario restaura os valores iniciais. Para salvar o PDF, clique Gerar 
 Se as cores nao aparecerem, ative Graficos de segundo plano nas opcoes de impressao.
 
 V1.6: Texto de Condicao atualizado integralmente conforme solicitado.
+
+V1.7: Correção do esquema de cores claro e contraste explícito na impressão/PDF. Teste o PDF antes de atualizar o GitHub.
